@@ -8,7 +8,7 @@ tags: [react, typescript, cloudflare, application-security]
 
 [HP Quiz](https://hpquiz.canberkefe.dev/) is a Harry Potter film quiz and Sorting Hat fan project. It has 60 questions for each of the eight films, quick and detailed rounds, and a 28-scenario house sorting experience. This note explains the engineering decisions behind saved progress, shared results and moderation.
 
-The app is available through my [project catalogue](/aislop/). It is an independent fan experience, rather than an official Harry Potter test.
+HP Quiz is an independent fan experience, rather than an official Harry Potter test.
 
 ## Two kinds of state
 
@@ -72,4 +72,4 @@ The checks cover question and answer identifiers, score calculation, house ties,
 
 The production submission path was tested through a normal browser: a deliberately created test result passed Turnstile, entered the pending queue, appeared publicly after approval and was then excluded from the public list. Existing participant results were not used as test fixtures.
 
-You can [try HP Quiz](https://hpquiz.canberkefe.dev/), read [about my work](/about/), or explore [Laşatemikantare and the project catalogue](/aislop/).
+You can [try HP Quiz](https://hpquiz.canberkefe.dev/), read [about my work](/about/), or explore [Laşatemikantare](https://learnitalianwithme.canberkefe.dev/).
